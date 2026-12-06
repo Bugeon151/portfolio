@@ -7,7 +7,7 @@
 <meta name="color-scheme" content="light">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2712%27 fill=%27%23141414%27/%3E%3Ctext x=%2732%27 y=%2742%27 text-anchor=%27middle%27 font-family=%27Helvetica,Arial,sans-serif%27 font-weight=%27700%27 font-size=%2726%27 fill=%27%23ededed%27%3EBP%3C/text%3E%3C/svg%3E">
 <title>Projects · Bugeon Park (박부건)</title>
-<meta name="description" content="Projects by Bugeon Park (박부건): TRICKMALL, NEAR-ZERO X, MobiLens, JamoDecoder, CIVIC-EYE, CISS, Team PJ products and more, with measured results and their limits. 박부건의 프로젝트.">
+<meta name="description" content="Projects by Bugeon Park (박부건): TRICKMALL, NEAR-ZERO X, MobiLens, WonWay, JamoDecoder, CIVIC-EYE, CISS, Team PJ products and more, with measured results and their limits. 박부건의 프로젝트.">
 <meta name="author" content="Bugeon Park">
 <link rel="canonical" href="https://bugeon.vercel.app/projects">
 <meta property="og:type" content="website">
@@ -244,6 +244,20 @@ footer{padding-block:28px 48px;border-top:1px solid var(--rule);font-size:13.5px
           <tr class="lim"><th><span lang="ko">한계</span><span lang="en">Limit</span></th><td colspan="2"><span lang="ko">의료 공급은 시설 수로 근사했고, 재가요양 시설 정원의 69%만 좌표를 확보했습니다. 취약 지수 순위는 수요 항목의 영향이 큽니다(ρ = 0.94).</span><span lang="en">Medical supply is approximated by facility counts, and only 69% of home-care capacity could be geocoded. The vulnerability ranking leans heavily on the need term (ρ = 0.94).</span></td></tr>
         </table>
         <div class="shots"><a class="shot" href="img/shots/mobilens-mvi.jpg" data-ko="성남시 동별 이동취약지수(MVI) 지도, 상위 5개 동 표시" data-en="MobiLens: mobility vulnerability index (MVI) by neighborhood in Seongnam, top 5 labeled"><img src="img/shots/mobilens-mvi.jpg" alt="MobiLens: mobility vulnerability index (MVI) by neighborhood in Seongnam, top 5 labeled" width="1390" height="1296" loading="lazy"></a><a class="shot" href="img/shots/mobilens-routes.jpg" data-ko="정책 A/B/C 거점과 차량 순환노선(OSM 차량망 최단경로)" data-en="Policy A/B/C hubs and vehicle loop routes (shortest paths on the OSM road network)"><img src="img/shots/mobilens-routes.jpg" alt="Policy A/B/C hubs and vehicle loop routes (shortest paths on the OSM road network)" width="1382" height="1345" loading="lazy"></a><a class="shot" href="img/shots/mobilens-before-after.jpg" data-ko="정책 시행 전후 비교" data-en="Before and after each policy"><img src="img/shots/mobilens-before-after.jpg" alt="Before and after each policy" width="1317" height="793" loading="lazy"></a></div>
+      </article>
+
+      <article class="rec" id="p-wonway">
+        <div class="rec__h"><h3>WonWay</h3><div class="meta"><span>AI agents, blockchain</span><span lang="ko">본선 진출</span><span lang="en">Finalist</span><a href="https://team-pj-lab.github.io/hsk-horizon-hackathon-2026-wonway/" target="_blank" rel="noopener"><span lang="ko">사이트</span><span lang="en">Site</span> ↗</a><a href="https://github.com/TEAM-PJ-LAB/hsk-horizon-hackathon-2026-wonway" target="_blank" rel="noopener">GitHub ↗</a></div></div>
+        <p class="rec__sum" lang="ko">한국 수출 기업의 AI 에이전트와 해외 바이어의 에이전트가 무역 대금을 스스로 정산하게 하는 시스템. 바이어가 HSP(HashKey Settlement Platform)로 USD 스테이블코인을 내면, AI 환전 데스크가 시장 환율에서 미리 알린 스프레드만 뺀 원화를 판매자에게 보내고, 위험 한도는 컨트랙트가 온체인에서 강제합니다. HSK Chain Horizon Hackathon · Seoul(HashKey Chain 주최) 본선 진출, 서울 데모데이(2026-12-05) 발표팀. Team PJ 2인 팀, 컨트랙트·에이전트 개발 전담(2026.12).</p>
+        <p class="rec__sum" lang="en">Lets a Korean exporter's AI agent and an overseas buyer's agent settle a trade invoice on their own. The buyer pays in a USD stablecoin through HSP (HashKey Settlement Platform); an AI FX desk delivers KRW to the seller at the market rate minus a quoted spread, inside risk limits the contract enforces on-chain. Finalist, HSK Chain Horizon Hackathon · Seoul (hosted by HashKey Chain), selected for the Demo Day in Seoul (2026-12-05). Two-person Team PJ entry; I built the contracts and the agent (Dec 2026).</p>
+        <table class="m">
+          <caption><span lang="ko">기록: HSK Chain 테스트넷·메인넷, 저장소 README 기준</span><span lang="en">Record: HSK Chain testnet and mainnet, as stated in the repo README</span></caption>
+          <tr><th><span lang="ko">메인넷 배포</span><span lang="en">Mainnet</span></th><td class="v"><span lang="ko">7개</span><span lang="en">7</span></td><td class="c"><span lang="ko">컨트랙트 전부 Blockscout 소스 검증, 소유자 키와 에이전트 키 분리(2026-12-05)</span><span lang="en">Contracts, all source-verified on Blockscout; owner and agent keys separated (2026-12-05)</span></td></tr>
+          <tr><th><span lang="ko">실제 HSP 결제</span><span lang="en">Live HSP payment</span></th><td class="v">79.5 s</td><td class="c"><span lang="ko">5 USD 청구서 1건, 결제부터 원화 지급까지(운영자 확인 포함)</span><span lang="en">One 5 USD invoice, payment to KRW delivery, operator check included</span></td></tr>
+          <tr><th><span lang="ko">HSKSwap 첫 거래</span><span lang="en">First HSKSwap trades</span></th><td class="v">673.50</td><td class="c"><span lang="ko">USD. 3건·52초에 기준 환율 대비 확보한 차익</span><span lang="en">USD of edge over the reference rate, 3 trades in 52 s</span></td></tr>
+          <tr><th><span lang="ko">테스트</span><span lang="en">Tests</span></th><td class="v">200</td><td class="c"><span lang="ko">Hardhat 59, Python 130, 로컬 체인 11</span><span lang="en">59 Hardhat, 130 Python, 11 on a local chain</span></td></tr>
+          <tr class="lim"><th><span lang="ko">한계</span><span lang="en">Limit</span></th><td colspan="2"><span lang="ko">규제를 받는 원화 스테이블코인이 아직 없어 가치 없는 테스트 토큰 tKRW를 씁니다. 무료 환율 출처는 일 단위이고, HSP 결제를 확인하는 정산 에이전트는 신뢰 역할입니다.</span><span lang="en">No regulated KRW stablecoin is live yet, so the KRW leg is tKRW, a valueless test token. Free rate sources are daily, and the settlement agent that attests HSP payments is a trusted role.</span></td></tr>
+        </table>
       </article>
 
       <article class="rec" id="p-jamodecoder">
